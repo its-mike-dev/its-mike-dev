@@ -29,3 +29,8 @@
   <img src="assets/icons/robloxstudio.svg" width="30" height="30" alt="Roblox Studio"/> &nbsp;&nbsp;
   <img src="assets/icons/effectcraft.svg" width="30" height="30" alt="EffectCraft"/>
 </p>
+
+<p align="center">
+  <a href="https://discord.gg/Nqj8FjtP8c">Discord (WK // Maps &amp; Mods)</a> &nbsp;·&nbsp;
+  <a href="https://its-mike-dev.github.io/sisyphus-15/">SISYPHUS // 15</a>
+</p>
